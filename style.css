@@ -1,0 +1,68 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    background: #0f172a;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    overflow: hidden;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.background-blobs {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: radial-gradient(circle at 20% 30%, #ec4899 0%, transparent 40%),
+                radial-gradient(circle at 80% 70%, #8b5cf6 0%, transparent 40%);
+    filter: blur(80px);
+    z-index: -1;
+}
+
+.page {
+    position: absolute;
+    inset: 0;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 30px;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    transition: 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    opacity: 0;
+    transform: scale(0.8);
+    pointer-events: none;
+}
+
+.page.active { opacity: 1; transform: scale(1); pointer-events: all; }
+
+input {
+    background: rgba(255, 255, 255, 0.1);
+    border: 2px solid #ec4899;
+    padding: 12px 20px;
+    border-radius: 12px;
+    color: white;
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+    outline: none;
+    width: 80%;
+}
+
+.shayari { font-style: italic; font-size: 1.3rem; line-height: 1.8; color: #e2e8f0; }
+.highlight { color: #f472b6; font-weight: bold; font-size: 1.6rem; display: block; margin: 10px 0; }
+
+button {
+    padding: 12px 35px;
+    border: none;
+    border-radius: 50px;
+    background: linear-gradient(45deg, #ec4899, #8b5cf6);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personalized Love Journey</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-blobs"></div>
+
+    <main class="container">
+        <!-- Page 1: Name Input -->
+        <section id="page1" class="page active">
+            <h1>Aapka Naam? ✨</h1>
+            <input type="text" id="userName" placeholder="Enter your name here..." autocomplete="off">
+            <button onclick="startJourney()">Next Step →</button>
+        </section>
+
+        <!-- Page 2: Personalized Shayari -->
+        <section id="page2" class="page">
+            <h1 id="greeting">Hello!</h1>
+            <p class="shayari">
+                "Mohabbat ka koi rang nahi phir bhi wo <br>
+                rangeen hai,<br>
+                <span class="highlight" id="displayName"></span> ki har ada <br>
+                sabse haseen hai." ✨
+            </p>
+            <button onclick="nextPage(3)">Go Further →</button>
+        </section>
+
+        <!-- Page 3: Final Surprise -->
+        <section id="page3" class="page">
+            <h1>Always & Forever ♾️</h1>
+            <div class="interactive-area" id="sparkle-zone">
+                Move your mouse here!
+            </div>
+            <button onclick="nextPage(1)">Restart</button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
